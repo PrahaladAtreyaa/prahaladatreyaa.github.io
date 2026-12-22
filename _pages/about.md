@@ -21,4 +21,4 @@ I studied at **BITS Pilani**, where I did an MSc in Mathematics and a BE in Elec
 ## Places that shaped the last year
 
 - **Network School, Malaysia (November 2025):** lived in a startup society and recorded conversations with the founders I met there.
-- **Edge City India, Goa (October 2026):** three weeks in a pop-up city, filming episodes with founders and creators.
+- **Edge City India, Goa (October 2026):** spent three weeks in a pop-up city as part of its content creation residency, filming podcast conversations with founders and creators.
