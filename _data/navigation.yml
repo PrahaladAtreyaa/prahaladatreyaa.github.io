@@ -1,34 +1,16 @@
-# main links links
+# main links
 main:
-
   - title: "About"
     url: /about/
-
+  - title: "Work"
+    url: /work/
+  - title: "Podcast"
+    url: /podcast/
+  - title: "Community"
+    url: /community/
   - title: "Research"
     url: /research/
-    
-  - title: "Publications"
-    url: /publications/
-
-  - title: "Talks"
-    url: /talks/
-
-  - title: "Portfolio"
-    url: /portfolio/
-
-  - title: "Join"
-    url: /join/
-
-  # - title: "Teaching"
-  #   url: /teaching/
-
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-
-  # - title: "CV"
-  #   url: https://drive.google.com/file/d/1oBKH8KcenkU6O-Mfp63nLB4Mrw7X2xbY/view?usp=sharing
-
-  # - title: "Guide"
-  #   url: /markdown/
-    
-
+  - title: "CV"
+    url: /assets/files/Prahalad_Atreyaa_Ashok_CV.pdf
+  - title: "Contact"
+    url: /contact/

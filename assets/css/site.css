@@ -1,0 +1,40 @@
+/* Small additions on top of Minimal Mistakes. Colours follow the theme's default skin. */
+:root { --accent: #1f5f8b; --line: #e3e6e8; --muted: #5f6b73; --soft: #f5f7f8; }
+
+.page__content .lead { font-size: 1.15em; line-height: 1.55; }
+.page__content h2 { margin-top: 1.8em; }
+.page__content a { color: var(--accent); }
+.page__content a:visited { color: var(--accent); }
+
+.actions { display: flex; flex-wrap: wrap; gap: .6em; margin: 1.4em 0 .4em; }
+.actions a { display: inline-block; padding: .55em 1.05em; border: 1px solid var(--accent); border-radius: 6px; font-size: .85em; font-weight: 600; text-decoration: none; color: var(--accent); }
+.actions a:visited { color: var(--accent); }
+.actions a:hover { background: var(--soft); }
+.actions a.primary, .actions a.primary:visited { background: var(--accent); color: #fff; }
+.actions a.primary:hover { background: #174a6d; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 1.1em; margin: 1.2em 0 1.6em; }
+.card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+.card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.card.photo img { aspect-ratio: 4 / 3; }
+.card .in { padding: .9em 1em 1.05em; }
+.page__content .card h3 { margin: 0 0 .35em; font-size: 1em; line-height: 1.35; }
+.page__content .card p { margin: 0; font-size: .82em; line-height: 1.5; color: var(--muted); }
+.page__content .card p + p { margin-top: .5em; }
+
+.role { border-left: 3px solid var(--line); padding: 0 0 .2em 1.1em; margin: 0 0 1.5em; }
+.page__content .role h3 { margin: 0; font-size: 1.05em; }
+.page__content .role .when { margin: .1em 0 .5em; font-size: .8em; color: var(--muted); }
+.page__content .role ul { margin: 0 0 0 1.1em; font-size: .9em; }
+.page__content .role li { margin-bottom: .35em; }
+
+.brand { display: flex; align-items: center; gap: 1.1em; margin: .4em 0 1em; }
+.brand img { flex: none; width: 92px; height: 92px; border-radius: 50%; object-fit: cover; }
+.page__content .brand p { margin: 0; }
+
+.tag { display: inline-block; padding: .1em .6em; border-radius: 99px; background: var(--soft); border: 1px solid var(--line); color: var(--muted); font-size: .7em; font-weight: 600; vertical-align: middle; }
+
+@media (max-width: 480px) {
+  .brand { align-items: flex-start; }
+  .brand img { width: 68px; height: 68px; }
+}

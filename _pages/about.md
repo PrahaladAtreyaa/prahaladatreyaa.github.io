@@ -2,17 +2,23 @@
 title: "About"
 permalink: /about/
 layout: single
+classes: wide
 author_profile: true
+excerpt: "Prahalad Atreyaa Ashok: senior software engineer, podcast host, climber and certified yoga teacher in Bengaluru."
 ---
 
-## About Me
+I'm a senior software engineer in Bengaluru, working on backend services, cloud infrastructure and security.
 
-Hello! I’m **Prahalad Atreyaa**, and here’s a bit about my background:
+I studied at **BITS Pilani**, where I did an MSc in Mathematics and a BE in Electrical and Electronics. I started out at JPMorgan Chase, moved to ServiceNow to work on cloud discovery and generative AI, and joined GoDaddy in 2025. The details are on the [work page](/work/).
 
-- **Education**: BE (Hons) Electrical and Electronics Engineering & MSc (Hons) Mathematics at BITS Pilani.
-- **Experience**: 5.5+ years in Back-end software development, research roles and internships.
-- **Interests**: Machine Learning, Artificial Intelligence, Large language models, Distributed systems, Cloud computing, Genetic algorithms, evolutionary computation, Genomics, and Personalized medicine.
+## Outside work
 
-I’m passionate about building products & technologies that make a positive impact in society.
+- **Podcast:** I host [Melting Pot Jibber Jabber](/podcast/) with Himanshu Goel. We talk to people building unusual things.
+- **Community:** I run [free bouldering sessions, football games and tech meetups](/community/) in Bengaluru.
+- **Bouldering:** my main hobby. I track the journey at [@lesschalkmoreoverhangs](https://www.instagram.com/lesschalkmoreoverhangs/).
+- **Yoga:** I'm a certified teacher (500 hours, Sri Sri School of Yoga).
 
-In my free time, I enjoy playing football (soccer) and badminton, gymming, and doing yoga.
+## Places that shaped the last year
+
+- **Network School, Malaysia (November 2025):** lived in a startup society and recorded conversations with the founders I met there.
+- **Edge City India, Goa (October 2026):** three weeks in a pop-up city, filming episodes with founders and creators.

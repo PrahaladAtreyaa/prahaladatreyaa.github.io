@@ -2,7 +2,9 @@
 # Basic Site Settings
 # ----------------------------------------------------------
 title: "Prahalad Atreyaa"
-description: "A simplified yet classic personal website using Jekyll + Minimal Mistakes"
+description: "Senior software engineer in Bengaluru working on backend, cloud and security. Host of the Melting Pot Jibber Jabber podcast and organiser of a free climbing, football and tech community."
+locale: "en"
+og_image: "/assets/images/prahalad_dp.jpg"
 # If your repository is named <username>.github.io, set:
 url: "https://prahaladatreyaa.github.io"
 baseurl: ""
@@ -23,6 +25,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-include-cache   # <--- IMPORTANT for 'include_cached' used by Minimal Mistakes
+  - jekyll-redirect-from   # Sends old links (/portfolio/, /talks/, /publications/, /join/) to the new pages
 
 
 # Choose a built-in Minimal Mistakes skin. Options include:
@@ -38,8 +41,8 @@ minimal_mistakes_skin: "default"
 author:
   name: "Prahalad Atreyaa"
   avatar: "/assets/images/prahalad_dp.jpg"
-  bio: "Senior Software Engineer with 5 years of experience in back-end software development and research roles, specializing in Java, Python, and JavaScript stacks."
-  location: "India"
+  bio: "Senior software engineer (backend, cloud, security). Podcast host. Climber, footballer and certified yoga teacher."
+  location: "Bengaluru, India"
   links:
     - label: "GitHub"
       icon: "fab fa-github"
@@ -47,10 +50,29 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
       url: "https://www.linkedin.com/in/prahaladatreyaaa/"
+    - label: "X"
+      icon: "fab fa-x-twitter"
+      url: "https://x.com/prahaladatreyaa"
+    - label: "Instagram"
+      icon: "fab fa-instagram"
+      url: "https://www.instagram.com/prahaladatreyaa/"
+    - label: "Podcast on YouTube"
+      icon: "fab fa-youtube"
+      url: "https://www.youtube.com/@MeltingpotJibberjabber"
     - label: "Google Scholar"
       icon: "fas fa-graduation-cap"
       url: "https://scholar.google.com/citations?user=EzpQM1sAAAAJ&hl=en"
-    # Add more links (Twitter, Google Scholar, etc.) as desired
+
+# Tells search engines which profiles are mine
+social:
+  type: Person
+  name: "Prahalad Atreyaa Ashok"
+  links:
+    - "https://www.linkedin.com/in/prahaladatreyaaa/"
+    - "https://github.com/prahaladatreyaa"
+    - "https://x.com/prahaladatreyaa"
+    - "https://www.instagram.com/prahaladatreyaa/"
+    - "https://www.youtube.com/@MeltingpotJibberjabber"
 
 # -------------------------------------------------------
 # Header Navigation (Top Nav Bar)
